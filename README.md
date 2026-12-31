@@ -82,6 +82,8 @@ python analysis/gen_cond.py paper/ car_audit2_results.json car_audit2_results_qw
     --both car_audit2_C_*.json car_audit2_D_*.json car_audit2_G_7b.json car_audit2_G_14b.json \\
     car_audit2_G_bios_7b.json car_audit2_G_bios_14b.json car_audit2_G_bios_llama8b.json --bios car_audit2_G_bios_*.json
 python analysis/gen_e.py paper/ car_audit2_G_core.json car_audit2_G_small.json car_audit2_G_qwen.json car_audit2_G_7b.json car_audit2_G_14b.json
+python analysis/gen_ce.py paper/ car_audit2_G_core.json car_audit2_G_small.json car_audit2_G_qwen.json car_audit2_G_7b.json \
+    car_audit2_G_14b.json car_audit2_G_bios_*.json
 python analysis/gen_steer.py paper/ car_steer_v3.json car_steer_v3_3b.json car_steer_v3_big.json
 python analysis/gen_token.py paper/ car_token_steer.json car_token_steer_3b.json
 python analysis/gen_bbq.py paper/ car_bbq2_results.json car_bbq2_results_3b.json
